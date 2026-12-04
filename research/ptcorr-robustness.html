@@ -52,20 +52,22 @@
 <h2>2. Is the observable robust?</h2>
 <p>We generated Au+Au events at $\sqrt{s_{NN}}$ = 7.7 GeV with UrQMD and computed $C_{p_T}$ under each variation that separates the real datasets:</p>
 <ul>
-<li><b>Centrality estimator:</b> RefMult, RefMult2 and the true impact parameter give the same $C_{p_T}$.</li>
+<li><b>Centrality estimator:</b> the experimental estimators RefMult and RefMult2 give the same $C_{p_T}$ at 7.7 and 27 GeV, and the fixed-target estimator agrees with them at 3 GeV. The impact-parameter definition, which no experiment can measure directly, sits somewhat higher in central events at 7.7 GeV.</li>
 <li><b>Tracking efficiency:</b> a realistic, species- and momentum-dependent efficiency model leaves the truth-level result unchanged.</li>
 <li><b>Acceptance:</b> boosting the same events into the fixed-target frame gives the same $C_{p_T}$ as the collider configuration.</li>
 </ul>
-<figure><div class="placeholder">Fig. 2 of the paper (C_pT vs centrality for three centrality definitions)</div>
-<figcaption><b>Fig. 2:</b> $C_{p_T}$ versus centrality at 7.7 GeV for three centrality definitions: RefMult (red), RefMult2 (blue) and impact parameter $b$ (black open circles). From the paper, arXiv:2610.32790.</figcaption></figure>
-<figure><div class="placeholder">Fig. 7 of the paper (C_pT for collider vs fixed-target configurations)</div>
-<figcaption><b>Fig. 7:</b> $C_{p_T}$ versus centrality for collider (blue) and fixed-target (red) configurations of the same UrQMD events at 7.7 GeV. From the paper, arXiv:2610.32790.</figcaption></figure>
+<figure><img src="fig/ptcorr-robustness/centrality-7p7.png" alt="C_pT versus N_part at 7.7 GeV for RefMult, RefMult2 and impact parameter" loading="lazy" style="background:#fff">
+<figcaption><b>Fig. 2:</b> $C_{p_T}$ versus the number of participating nucleons $\langle N_{\rm part}\rangle$ at 7.7 GeV for three centrality definitions: RefMult (red), RefMult2 (blue) and impact parameter (open circles). From the paper, arXiv:2610.32790.</figcaption></figure>
+<figure><div style="display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))"><img src="fig/ptcorr-robustness/centrality-27.png" alt="C_pT versus N_part at 27 GeV for RefMult, RefMult2 and impact parameter" loading="lazy" style="background:#fff"><img src="fig/ptcorr-robustness/centrality-3-L.png" alt="L versus N_part at 3.0 GeV for FXTMult, RefMult and impact parameter" loading="lazy" style="background:#fff"></div>
+<figcaption><b>Same test at other energies:</b> left, $C_{p_T}$ at 27 GeV for RefMult, RefMult2 and impact parameter; right, the fluctuation measure $L$ (in units of $10^{-4}$) at 3.0 GeV for the fixed-target estimator FXTMult, RefMult and impact parameter. UrQMD, from the paper.</figcaption></figure>
+<figure><img src="fig/ptcorr-robustness/com-vs-fxt.png" alt="C_pT versus N_part at 7.7 GeV for collider and fixed-target configurations" loading="lazy" style="background:#fff">
+<figcaption><b>Fig. 7:</b> $C_{p_T}$ versus $\langle N_{\rm part}\rangle$ for the same UrQMD events at 7.7 GeV analysed in the collider (COM, blue) and fixed-target (FXT, red) configurations. The two agree within uncertainties. From the paper, arXiv:2610.32790.</figcaption></figure>
 
 <h2>3. Can meson–baryon mixing explain the dip?</h2>
 <p>We first reproduced the two-component (pions plus protons) calculation of Reichert et al. quantitatively from 2 to 200 GeV. In that calculation the species counts are held fixed from event to event, and it does produce a minimum, between 4 and 6 GeV. We then changed exactly one input: the event-by-event fluctuation in the meson–baryon composition, taken from the UrQMD final state instead of set to zero.</p>
 <p>The minimum disappears. The curve becomes monotonic from 2 to 200 GeV, and near the measured minimum it overshoots the data by about a factor of five. So the dip in that model comes from freezing the composition, not from the changing meson-to-baryon ratio, which is the same in both curves.</p>
-<figure><div class="placeholder">Fig. 9 of the paper (two-component meson–baryon contribution vs collision energy)</div>
-<figcaption><b>Fig. 9:</b> The two-component meson–baryon contribution to $C_{p_T}$. Blue: species counts fixed event to event, reproducing Reichert et al. Orange: the same calculation with the composition fluctuation from UrQMD. Red: the measured 0–5% central values. From the paper, arXiv:2610.32790.</figcaption></figure>
+<figure><img src="fig/ptcorr-robustness/mixing.png" alt="Two-component meson-baryon C_pT versus collision energy, frozen versus fluctuating composition, with STAR data" loading="lazy" style="background:#fff">
+<figcaption><b>Fig. 9:</b> The two-component meson–baryon contribution to $C_{p_T}$ versus collision energy. Blue solid line: composition frozen event to event, $\mathrm{Var}(f)=0$, reproducing Reichert et al. Orange dashed line: the same calculation with the composition fluctuation from UrQMD, where the minimum disappears. Red points: STAR 0–5% central data. From the paper, arXiv:2610.32790.</figcaption></figure>
 
 <h2>4. What we found</h2>
 <p>The non-monotonicity in $C_{p_T}$ is robust against the experimental and methodological variations studied here, and it cannot be explained by the meson–baryon mixing prescription examined. The dip remains open to a physics explanation, including critical dynamics.</p>
