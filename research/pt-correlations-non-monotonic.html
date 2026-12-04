@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Non-monotonic pT correlations, explained — Rutik Manikandhan</title>
+<meta name="description" content="Rutik Manikandhan: experimental nuclear physics, QCD phase diagram, STAR and EIC">
+<meta property="og:title" content="Non-monotonic pT correlations, explained — Rutik Manikandhan">
+<meta property="og:description" content="Rutik Manikandhan: experimental nuclear physics, QCD phase diagram, STAR and EIC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<!-- Math: write $...$ inline or $$...$$ display -->
+<script>window.MathJax={tex:{inlineMath:[['$','$']]}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <div class="id">
+    <a class="avatar" href="../index.html" aria-label="Home">RM</a>
+    <div>
+      <h1><a href="../index.html">Rutik Manikandhan</a></h1>
+      <p>Postdoctoral Researcher · Experimental nuclear physics</p>
+      <p>The Ohio State University · <a href="mailto:manikandhan.rutik@gmail.com">Email</a> · <a href="https://orcid.org/0000-0002-2137-9959">ORCID</a></p>
+    </div>
+  </div>
+  <nav class="site-nav">
+<a href="../index.html">Home</a>
+<a href="../research.html">Research</a>
+<a href="../publications.html">Publications</a>
+<a href="../talks.html">Talks</a>
+<a href="../about.html">About</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<a class="back" href="../research.html">← Research explained</a>
+<div class="eyebrow">STAR · RHIC Beam Energy Scan</div>
+<h1 class="article-title"><a href="https://doi.org/10.1103/2xsn-rgx3">Non-Monotonicity of Transverse Momentum Correlations in Au+Au Collisions at RHIC</a></h1>
+<p class="subtitle">How momentum correlations between particles change with collision energy, and what a turn in that trend may tell us about the QCD phase diagram.</p>
+<p class="byline">STAR Collaboration · <b>Phys. Rev. Lett. (2026)</b></p>
+<p class="role"><b>My role:</b> <span class="todo">e.g. principal analyzer; measured the correlator across BES-II energies</span></p>
+<div class="buttons"><a class="btn" href="https://doi.org/10.1103/2xsn-rgx3">Paper</a><a class="btn" href="https://arxiv.org/abs/2604.06434">arXiv</a><a class="btn" href="https://arxiv.org/abs/2609.26449">SQM 2026 proceedings</a></div>
+
+<section class="summary"><h2>In one paragraph</h2>
+<p>When gold nuclei collide at RHIC they make a tiny drop of hot, dense nuclear matter. By lowering the collision energy, the Beam Energy Scan pushes that matter toward higher baryon density, where QCD may have a phase transition and a critical point. One way to look for it is to ask how strongly the momenta of particles from the same collision are correlated. We measured this two-particle transverse-momentum correlation across the BES-II energies, down to 3.0 GeV, and found that it does not change smoothly with energy. <span class="todo">Add the headline result in one sentence</span></p></section>
+
+<h2>1. The gap</h2>
+<p>Lattice QCD tells us that at zero baryon density hadrons melt into quark–gluon plasma through a smooth crossover. At high baryon density the nature of the transition is unknown, and a critical point may separate the two regimes. Fluctuations, which grow near a critical point, are the main experimental handle.</p>
+<h2>2. What we measured</h2>
+<p>For each event we compare every pair of charged particles' transverse momenta to the average over all events, $\langle\langle p_T\rangle\rangle$:</p>
+<p>$$ \langle \Delta p_{T,i}\, \Delta p_{T,j} \rangle = \left\langle \frac{1}{N_{\text{pairs}}} \sum_{i\neq j} \big(p_{T,i}-\langle\langle p_T\rangle\rangle\big)\big(p_{T,j}-\langle\langle p_T\rangle\rangle\big) \right\rangle_{\text{events}} $$</p>
+<p>A non-zero value means dynamical fluctuations beyond random chance. We scale it by $\langle\langle p_T\rangle\rangle$ so different energies can be compared.</p>
+<figure><div class="placeholder">Figure 1: correlator vs. collision energy (research/fig/pt-correlations/fig1.png)</div>
+<figcaption><b>Fig. 1:</b> <span class="todo">Caption</span> From the paper.</figcaption></figure>
+<h2>3. What we compared to</h2>
+<p><span class="todo">Models used as baselines, e.g. UrQMD, HIJING, Blast-Wave</span></p>
+<h2>4. What we found</h2>
+<p><span class="todo">The non-monotonic trend: where it turns, how significant it is</span></p>
+<h2>5. What comes next</h2>
+<p>Follow-up work checks how robust the scaled correlator is and how much meson–baryon fluctuations contribute (<a href="https://arxiv.org/abs/2610.32790">arXiv:2610.32790</a>), and uses $p_T$ correlations to constrain the equation of state and specific heat of QCD matter.</p>
+
+<h2>Cite this work</h2>
+<div class="cite"><span class="todo">Paste the BibTeX from the journal page</span></div>
+
+<div class="pager"><span></span><a href="../research.html">All research</a><span></span></div>
+
+</div></main>
+<footer class="site-footer"><div class="wrap">
+  <a href="../index.html">Rutik Manikandhan</a> · The Ohio State University, Columbus, Ohio · <a href="mailto:manikandhan.rutik@gmail.com">manikandhan.rutik@gmail.com</a>
+  <br>Built with plain HTML on GitHub Pages.
+</div></footer>
+</body>
+</html>

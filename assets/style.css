@@ -1,0 +1,138 @@
+/* Research site — single-column academic layout */
+:root {
+  --bg: #fbfaf7;
+  --ink: #1d1d1f;
+  --muted: #5f6368;
+  --rule: #e4e1da;
+  --accent: #1f5f73;
+  --accent-soft: #e8f0f2;
+  --serif: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --measure: 46rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171a; --ink: #e8e6e1; --muted: #a0a4a8;
+    --rule: #2c2f33; --accent: #7cc4d6; --accent-soft: #1e2a2e;
+  }
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--serif); line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+.wrap { max-width: var(--measure); margin: 0 auto; padding: 0 1.25rem; }
+
+/* Header */
+.site-header { padding: 2.5rem 0 0; }
+.id { display: flex; gap: 1.1rem; align-items: center; }
+.id img, .id .avatar {
+  width: 84px; height: 84px; border-radius: 50%; object-fit: cover;
+  background: var(--accent-soft); flex: none;
+  display: grid; place-items: center; font-family: var(--sans);
+  font-weight: 600; color: var(--accent); font-size: 1.6rem; text-decoration: none;
+}
+.id h1 { font-size: 1.55rem; margin: 0; line-height: 1.2; }
+.id h1 a { color: inherit; text-decoration: none; }
+.id p { margin: .15rem 0 0; font-family: var(--sans); font-size: .82rem; color: var(--muted); }
+.id p a { color: var(--muted); }
+nav.site-nav {
+  margin-top: 1.4rem; padding: .6rem 0; border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule); font-family: var(--sans); font-size: .85rem;
+  display: flex; gap: 1.4rem; flex-wrap: wrap;
+}
+nav.site-nav a { color: var(--muted); text-decoration: none; }
+nav.site-nav a:hover, nav.site-nav a[aria-current="page"] { color: var(--ink); }
+nav.site-nav a[aria-current="page"] { font-weight: 600; }
+
+main { padding: 2rem 0 3rem; }
+h1, h2, h3 { line-height: 1.25; font-weight: 600; }
+h2 { font-size: 1.3rem; margin: 2.4rem 0 .6rem; }
+h3 { font-size: 1.05rem; margin: 1.6rem 0 .4rem; }
+.muted { color: var(--muted); }
+.small { font-size: .85rem; }
+.sans { font-family: var(--sans); }
+
+/* Article (paper explainer) */
+.back { font-family: var(--sans); font-size: .82rem; text-decoration: none; }
+.eyebrow {
+  font-family: var(--sans); font-size: .72rem; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--accent); margin: 1.4rem 0 .4rem;
+}
+.article-title { font-size: 2rem; margin: 0 0 .5rem; }
+.article-title a { color: inherit; text-decoration: none; }
+.subtitle { font-style: italic; font-size: 1.1rem; color: var(--muted); margin: 0 0 1rem; }
+.byline { font-family: var(--sans); font-size: .85rem; margin: 0; }
+.byline b { font-weight: 600; }
+.role { font-family: var(--sans); font-size: .85rem; color: var(--muted); margin: .3rem 0 0; }
+.buttons { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1.1rem 0 0; }
+.btn {
+  font-family: var(--sans); font-size: .8rem; text-decoration: none;
+  padding: .35rem .8rem; border: 1px solid var(--accent); border-radius: 999px;
+}
+.btn:hover { background: var(--accent-soft); }
+.summary {
+  margin: 2rem 0; padding: 1.1rem 1.3rem; background: var(--accent-soft);
+  border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0;
+}
+.summary h2 { margin: 0 0 .4rem; font-size: 1rem; font-family: var(--sans); }
+.summary p { margin: 0; }
+.callout { font-weight: 600; font-style: italic; }
+ol.sections { counter-reset: s; list-style: none; padding: 0; }
+figure { margin: 1.8rem 0; }
+figure img, figure .placeholder { width: 100%; border-radius: 6px; border: 1px solid var(--rule); }
+figure .placeholder {
+  aspect-ratio: 16/9; display: grid; place-items: center; color: var(--muted);
+  font-family: var(--sans); font-size: .85rem; background: repeating-linear-gradient(
+    45deg, transparent 0 10px, var(--rule) 10px 11px);
+}
+figcaption { font-style: italic; font-size: .88rem; color: var(--muted); margin-top: .5rem; }
+figcaption b { font-style: normal; color: var(--ink); }
+.cite {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .78rem;
+  background: var(--accent-soft); padding: 1rem; border-radius: 6px; overflow-x: auto;
+  white-space: pre-wrap;
+}
+.pager {
+  display: flex; justify-content: space-between; gap: 1rem; font-family: var(--sans);
+  font-size: .82rem; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule);
+}
+
+/* Lists of papers / explainers / talks */
+.list { list-style: none; padding: 0; margin: 0; }
+.list li { padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+.list li:last-child { border-bottom: 0; }
+.list .t { font-weight: 600; }
+.list .meta { font-family: var(--sans); font-size: .8rem; color: var(--muted); }
+.list .links { font-family: var(--sans); font-size: .8rem; margin-top: .2rem; }
+.list .links a { margin-right: .8rem; }
+.year { font-family: var(--sans); font-size: .75rem; letter-spacing: .08em; color: var(--muted); margin: 2rem 0 0; }
+
+.card-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+.card {
+  display: block; padding: 1.1rem 1.2rem; border: 1px solid var(--rule); border-radius: 8px;
+  text-decoration: none; color: var(--ink); background: var(--bg);
+}
+.card:hover { border-color: var(--accent); }
+.card .eyebrow { margin: 0 0 .3rem; }
+.card h3 { margin: 0 0 .3rem; }
+.card p { margin: 0; font-size: .9rem; color: var(--muted); }
+.planned { border-style: dashed; }
+
+.todo { background: #fff3c4; color: #5a4600; padding: 0 .25rem; border-radius: 3px; font-family: var(--sans); font-size: .75em; }
+@media (prefers-color-scheme: dark) { .todo { background: #4a3d00; color: #ffe58a; } }
+
+footer.site-footer {
+  border-top: 1px solid var(--rule); padding: 1.5rem 0 3rem;
+  font-family: var(--sans); font-size: .8rem; color: var(--muted);
+}
+footer.site-footer a { color: var(--muted); }
+
+@media (max-width: 560px) {
+  html { font-size: 17px; }
+  .article-title { font-size: 1.6rem; }
+}
