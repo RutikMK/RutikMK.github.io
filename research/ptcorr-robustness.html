@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robustness of the pT correlator, explained — Rutik Manikandhan</title>
+<meta name="description" content="Rutik Manikandhan: experimental nuclear physics, QCD phase diagram, STAR and EIC">
+<meta property="og:title" content="Non-monotonic pT correlations, explained — Rutik Manikandhan">
+<meta property="og:description" content="Rutik Manikandhan: experimental nuclear physics, QCD phase diagram, STAR and EIC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<!-- Math: write $...$ inline or $$...$$ display -->
+<script>window.MathJax={tex:{inlineMath:[['$','$']]}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <div class="id">
+    <a href="../index.html"><img src="../assets/photo.jpg" alt="Rutik Manikandhan" width="84" height="84"></a>
+    <div>
+      <h1><a href="../index.html">Rutik Manikandhan</a></h1>
+      <p>Postdoctoral Researcher · Experimental nuclear physics</p>
+      <p>The Ohio State University · <a href="mailto:manikandhan.rutik@gmail.com">Email</a> · <a href="https://orcid.org/0000-0002-2137-9959">ORCID</a></p>
+    </div>
+  </div>
+  <nav class="site-nav">
+<a href="../index.html">Home</a>
+<a href="../research.html">Research</a>
+<a href="../publications.html">Publications</a>
+<a href="../talks.html">Talks</a>
+<a href="../about.html">About</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<a class="back" href="../research.html">← Research explained</a>
+<div class="eyebrow">UrQMD · Theory and phenomenology</div>
+<h1 class="article-title"><a href="https://arxiv.org/abs/2610.32790">Robustness of the scaled transverse-momentum correlator and the contribution of meson–baryon fluctuations at RHIC energies</a></h1>
+<p class="subtitle">Is the dip in $C_{p_T}$ real physics, or an artifact of how it was measured? And can a changing mix of mesons and baryons explain it away?</p>
+<p class="byline">R. Manikandhan, R. Bellwied · <b>Submitted to Phys. Rev. C (2026)</b></p>
+<p class="role"><b>My role:</b> First author.</p>
+<div class="buttons"><a class="btn" href="https://arxiv.org/abs/2610.32790">arXiv</a><a class="btn" href="pt-correlations-non-monotonic.html">The measurement, explained</a></div>
+
+<section class="summary"><h2>In one paragraph</h2>
+<p>STAR saw a non-monotonic dip in the transverse-momentum correlator $C_{p_T}$ in central Au+Au collisions at low energies, a possible sign of the QCD critical point. Before reading physics into it, two questions need answers. Could the dip come from the way the data were taken, since centrality definitions, detector efficiency and collider versus fixed-target running all change across the energy scan? And could it come from something ordinary, namely the changing mix of mesons and baryons in the final state, as a recent paper proposed? Using the UrQMD transport model, we show that $C_{p_T}$ is robust against all of these experimental differences. We also show that the meson–baryon explanation only produces a dip if the mix is frozen event by event. Once the mix is allowed to fluctuate as it does in UrQMD, the dip disappears.</p></section>
+
+<h2>1. The gap</h2>
+<p>The measured dip sits exactly where the beam energy scan changes how data are taken: below about 7.7 GeV STAR runs in fixed-target mode, with a different acceptance, different efficiencies and different centrality estimators. A skeptic could fairly ask whether the dip is a seam between datasets. Separately, Reichert et al. proposed that the dip follows from the changing meson-to-baryon ratio alone, with no critical dynamics needed.</p>
+
+<h2>2. Is the observable robust?</h2>
+<p>We generated Au+Au events at $\sqrt{s_{NN}}$ = 7.7 GeV with UrQMD and computed $C_{p_T}$ under each variation that separates the real datasets:</p>
+<ul>
+<li><b>Centrality estimator:</b> RefMult, RefMult2 and the true impact parameter give the same $C_{p_T}$.</li>
+<li><b>Tracking efficiency:</b> a realistic, species- and momentum-dependent efficiency model leaves the truth-level result unchanged.</li>
+<li><b>Acceptance:</b> boosting the same events into the fixed-target frame gives the same $C_{p_T}$ as the collider configuration.</li>
+</ul>
+<figure><div class="placeholder">Fig. 2 of the paper (C_pT vs centrality for three centrality definitions)</div>
+<figcaption><b>Fig. 2:</b> $C_{p_T}$ versus centrality at 7.7 GeV for three centrality definitions: RefMult (red), RefMult2 (blue) and impact parameter $b$ (black open circles). From the paper, arXiv:2610.32790.</figcaption></figure>
+<figure><div class="placeholder">Fig. 7 of the paper (C_pT for collider vs fixed-target configurations)</div>
+<figcaption><b>Fig. 7:</b> $C_{p_T}$ versus centrality for collider (blue) and fixed-target (red) configurations of the same UrQMD events at 7.7 GeV. From the paper, arXiv:2610.32790.</figcaption></figure>
+
+<h2>3. Can meson–baryon mixing explain the dip?</h2>
+<p>We first reproduced the two-component (pions plus protons) calculation of Reichert et al. quantitatively from 2 to 200 GeV. In that calculation the species counts are held fixed from event to event, and it does produce a minimum, between 4 and 6 GeV. We then changed exactly one input: the event-by-event fluctuation in the meson–baryon composition, taken from the UrQMD final state instead of set to zero.</p>
+<p>The minimum disappears. The curve becomes monotonic from 2 to 200 GeV, and near the measured minimum it overshoots the data by about a factor of five. So the dip in that model comes from freezing the composition, not from the changing meson-to-baryon ratio, which is the same in both curves.</p>
+<figure><div class="placeholder">Fig. 9 of the paper (two-component meson–baryon contribution vs collision energy)</div>
+<figcaption><b>Fig. 9:</b> The two-component meson–baryon contribution to $C_{p_T}$. Blue: species counts fixed event to event, reproducing Reichert et al. Orange: the same calculation with the composition fluctuation from UrQMD. Red: the measured 0–5% central values. From the paper, arXiv:2610.32790.</figcaption></figure>
+
+<h2>4. What we found</h2>
+<p>The non-monotonicity in $C_{p_T}$ is robust against the experimental and methodological variations studied here, and it cannot be explained by the meson–baryon mixing prescription examined. The dip remains open to a physics explanation, including critical dynamics.</p>
+
+<h2>5. What comes next</h2>
+<p>Quantitative comparisons with theories that predict non-monotonic temperature fluctuations near the phase transition, and new measurements in this energy range, especially p+p collisions and heavy-ion collisions with HADES at SIS18 and CBM at FAIR.</p>
+
+<h2>Cite this work</h2>
+<div class="cite mathjax_ignore">@article{Manikandhan:2026robust,
+  author        = {Manikandhan, Rutik and Bellwied, Rene},
+  title         = {Robustness of the scaled transverse-momentum correlator and the contribution of meson--baryon fluctuations at RHIC energies},
+  year          = {2026},
+  eprint        = {2610.32790},
+  archivePrefix = {arXiv},
+  primaryClass  = {hep-ph},
+  note          = {Submitted to Phys. Rev. C}
+}</div>
+
+<div class="pager"><a href="pt-correlations-non-monotonic.html">← The measurement</a><a href="../research.html">All research</a><span></span></div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+  <a href="../index.html">Rutik Manikandhan</a> · The Ohio State University, Columbus, Ohio · <a href="mailto:manikandhan.rutik@gmail.com">manikandhan.rutik@gmail.com</a>
+  <br>Built with plain HTML on GitHub Pages.
+</div></footer>
+</body>
+</html>
