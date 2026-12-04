@@ -18,7 +18,7 @@
 <body>
 <header class="site-header"><div class="wrap">
   <div class="id">
-    <a class="avatar" href="../index.html" aria-label="Home">RM</a>
+    <a href="../index.html"><img src="../assets/photo.jpg" alt="Rutik Manikandhan" width="84" height="84"></a>
     <div>
       <h1><a href="../index.html">Rutik Manikandhan</a></h1>
       <p>Postdoctoral Researcher · Experimental nuclear physics</p>
@@ -39,12 +39,12 @@
 <div class="eyebrow">STAR · RHIC Beam Energy Scan</div>
 <h1 class="article-title"><a href="https://doi.org/10.1103/2xsn-rgx3">Non-Monotonicity of Transverse Momentum Correlations in Au+Au Collisions at RHIC</a></h1>
 <p class="subtitle">How momentum correlations between particles change with collision energy, and what a turn in that trend may tell us about the QCD phase diagram.</p>
-<p class="byline">STAR Collaboration · <b>Phys. Rev. Lett. (2026)</b></p>
-<p class="role"><b>My role:</b> <span class="todo">e.g. principal analyzer; measured the correlator across BES-II energies</span></p>
+<p class="byline">STAR Collaboration · <b>Phys. Rev. Lett. 137, 132301 (2026)</b></p>
+<p class="role"><b>My role:</b> Primary author.</p>
 <div class="buttons"><a class="btn" href="https://doi.org/10.1103/2xsn-rgx3">Paper</a><a class="btn" href="https://arxiv.org/abs/2604.06434">arXiv</a><a class="btn" href="https://arxiv.org/abs/2609.26449">SQM 2026 proceedings</a></div>
 
 <section class="summary"><h2>In one paragraph</h2>
-<p>When gold nuclei collide at RHIC they make a tiny drop of hot, dense nuclear matter. By lowering the collision energy, the Beam Energy Scan pushes that matter toward higher baryon density, where QCD may have a phase transition and a critical point. One way to look for it is to ask how strongly the momenta of particles from the same collision are correlated. We measured this two-particle transverse-momentum correlation across the BES-II energies, down to 3.0 GeV, and found that it does not change smoothly with energy. <span class="todo">Add the headline result in one sentence</span></p></section>
+<p>When gold nuclei collide at RHIC they make a tiny drop of hot, dense nuclear matter. By lowering the collision energy, the Beam Energy Scan pushes that matter toward higher baryon density, where QCD may have a phase transition and a critical point. One way to look for it is to ask how strongly the momenta of particles from the same collision are correlated. We measured this two-particle transverse-momentum correlation across the BES-II energies, down to 3.0 GeV, and found that it does not change smoothly with energy. Instead we see a dip with 5σ significance against a data-driven baseline. That may help narrow down where the conjectured QCD critical point sits.</p></section>
 
 <h2>1. The gap</h2>
 <p>Lattice QCD tells us that at zero baryon density hadrons melt into quark–gluon plasma through a smooth crossover. At high baryon density the nature of the transition is unknown, and a critical point may separate the two regimes. Fluctuations, which grow near a critical point, are the main experimental handle.</p>
@@ -52,17 +52,32 @@
 <p>For each event we compare every pair of charged particles' transverse momenta to the average over all events, $\langle\langle p_T\rangle\rangle$:</p>
 <p>$$ \langle \Delta p_{T,i}\, \Delta p_{T,j} \rangle = \left\langle \frac{1}{N_{\text{pairs}}} \sum_{i\neq j} \big(p_{T,i}-\langle\langle p_T\rangle\rangle\big)\big(p_{T,j}-\langle\langle p_T\rangle\rangle\big) \right\rangle_{\text{events}} $$</p>
 <p>A non-zero value means dynamical fluctuations beyond random chance. We scale it by $\langle\langle p_T\rangle\rangle$ so different energies can be compared.</p>
-<figure><div class="placeholder">Figure 1: correlator vs. collision energy (research/fig/pt-correlations/fig1.png)</div>
-<figcaption><b>Fig. 1:</b> <span class="todo">Caption</span> From the paper.</figcaption></figure>
+<figure><div class="placeholder">Figure 4 of the paper: C<sub>pT</sub> vs. collision energy (image coming)</div>
+<figcaption><b>Fig. 1:</b> The scaled correlator $C_{p_T}$ as a function of collision energy $\sqrt{s_{NN}}$, compared with model and baseline expectations. From the paper (Fig. 4), Phys. Rev. Lett. 137, 132301.</figcaption></figure>
 <h2>3. What we compared to</h2>
-<p><span class="todo">Models used as baselines, e.g. UrQMD, HIJING, Blast-Wave</span></p>
+<p>We compared the data with three pictures that contain no critical point: a Boltzmann–Langevin model, the AMPT transport model, and an independent statistical emission scenario, where particles are emitted independently from a common source. We also built a baseline directly from the data, so the significance does not rest on any one model.</p>
 <h2>4. What we found</h2>
-<p><span class="todo">The non-monotonic trend: where it turns, how significant it is</span></p>
+<p>The correlator changes non-monotonically with collision energy, with a dip that is 5σ significant against the data-driven baseline. The independent statistical emission scenario describes the higher energies but breaks down completely at 3 GeV, which suggests the matter made there may be hadronic rather than a quark–gluon plasma.</p>
 <h2>5. What comes next</h2>
-<p>Follow-up work checks how robust the scaled correlator is and how much meson–baryon fluctuations contribute (<a href="https://arxiv.org/abs/2610.32790">arXiv:2610.32790</a>), and uses $p_T$ correlations to constrain the equation of state and specific heat of QCD matter.</p>
+<p>Next we use this measurement to probe the equation of state of nuclear matter at high density, and to extract the specific heat of the matter made at RHIC. A companion study tests how robust the scaled correlator is and how much meson–baryon fluctuations contribute (<a href="https://arxiv.org/abs/2610.32790">arXiv:2610.32790</a>).</p>
 
 <h2>Cite this work</h2>
-<div class="cite"><span class="todo">Paste the BibTeX from the journal page</span></div>
+<div class="cite mathjax_ignore">@article{STAR:2026pTcorr,
+  title         = {Nonmonotonicity of Transverse Momentum Correlations in $\mathrm{Au}+\text{Au}$ Collisions at RHIC},
+  author        = {Aboona, B. E. and others},
+  collaboration = {STAR Collaboration},
+  journal       = {Phys. Rev. Lett.},
+  volume        = {137},
+  issue         = {13},
+  pages         = {132301},
+  year          = {2026},
+  month         = {Sep},
+  publisher     = {American Physical Society},
+  doi           = {10.1103/2xsn-rgx3},
+  url           = {https://link.aps.org/doi/10.1103/2xsn-rgx3},
+  eprint        = {2604.06434},
+  archivePrefix = {arXiv}
+}</div>
 
 <div class="pager"><span></span><a href="../research.html">All research</a><span></span></div>
 
